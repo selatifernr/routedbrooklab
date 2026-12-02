@@ -28,20 +28,38 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int serene_orbit();
-extern "C" void golden_harbor();
-extern "C" void lucid_spruce();
-extern "C" void placid_hollow();
-extern "C" void quiet_thorn();
+extern "C" void serene_canyon();
+extern "C" void serene_thorn();
+extern "C" void swift_fjord();
+extern "C" void placid_harbor();
 
 int main() {
     square_value();
     product_range();
     half_value();
     is_palindrome();
-    golden_harbor();
-    lucid_spruce();
-    placid_hollow();
-    quiet_thorn();
+    divisor_count();
+    merge_text();
+    serene_canyon();
+    serene_thorn();
+    swift_fjord();
+    placid_harbor();
     return serene_orbit();
 }
