@@ -19,15 +19,6 @@ void half_value() {
     (void)half;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void divisor_count() {
     int n = 36;
     int count = 0;
@@ -37,29 +28,16 @@ void divisor_count() {
     (void)count;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int serene_orbit();
 extern "C" void serene_canyon();
-extern "C" void serene_thorn();
-extern "C" void swift_fjord();
-extern "C" void placid_harbor();
+extern "C" void noble_grove();
 
 int main() {
     square_value();
     product_range();
     half_value();
-    is_palindrome();
     divisor_count();
-    merge_text();
     serene_canyon();
-    serene_thorn();
-    swift_fjord();
-    placid_harbor();
+    noble_grove();
     return serene_orbit();
 }
