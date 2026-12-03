@@ -28,16 +28,38 @@ void divisor_count() {
     (void)count;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int serene_orbit();
-extern "C" void serene_canyon();
-extern "C" void noble_grove();
+extern "C" void misty_crescent();
+extern "C" void eager_haven();
+extern "C" void golden_maple();
+extern "C" void mellow_signal();
 
 int main() {
     square_value();
     product_range();
     half_value();
     divisor_count();
-    serene_canyon();
-    noble_grove();
+    is_palindrome();
+    merge_text();
+    misty_crescent();
+    eager_haven();
+    golden_maple();
+    mellow_signal();
     return serene_orbit();
 }
